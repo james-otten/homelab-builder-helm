@@ -1,0 +1,22 @@
+apiVersion: v2
+name: homelab-builder
+description: HLBuilder - plan, size and address your homelab (web app, API, IPAM service and PostgreSQL)
+type: application
+version: 0.1.0
+# Upstream publishes no release tags, only `latest` and `sha-<commit>` images
+# built from master. appVersion is the commit this chart was tested against, and
+# the images default to the tag `sha-<appVersion>`.
+appVersion: "5048037"
+kubeVersion: ">=1.23.0-0"
+home: "https://github.com/james-otten/homelab-builder-helm"
+sources:
+  - "https://github.com/james-otten/homelab-builder-helm"
+  - "https://github.com/Butterski/homelab-builder"
+icon: https://raw.githubusercontent.com/Butterski/homelab-builder/master/frontend/public/logo.svg
+keywords:
+  - homelab
+  - network
+  - planner
+maintainers:
+  - email: info@jamesotten.com
+    name: james-otten
