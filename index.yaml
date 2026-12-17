@@ -1,0 +1,28 @@
+apiVersion: v1
+entries:
+  homelab-builder:
+  - apiVersion: v2
+    appVersion: "5048037"
+    created: "2026-12-17T02:13:59.028841441Z"
+    description: HLBuilder - plan, size and address your homelab (web app, API, IPAM
+      service and PostgreSQL)
+    digest: 7e0cf4d9a69e8cbbb07981a12e308328b7d61b7cf5c95856d3e78888de15bdc1
+    home: https://github.com/james-otten/homelab-builder-helm
+    icon: https://raw.githubusercontent.com/Butterski/homelab-builder/master/frontend/public/logo.svg
+    keywords:
+    - homelab
+    - network
+    - planner
+    kubeVersion: '>=1.23.0-0'
+    maintainers:
+    - email: info@jamesotten.com
+      name: james-otten
+    name: homelab-builder
+    sources:
+    - https://github.com/james-otten/homelab-builder-helm
+    - https://github.com/Butterski/homelab-builder
+    type: application
+    urls:
+    - https://github.com/james-otten/homelab-builder-helm/releases/download/homelab-builder-0.1.0/homelab-builder-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-17T02:13:59.028849903Z"
