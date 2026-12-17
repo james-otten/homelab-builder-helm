@@ -102,7 +102,7 @@ The stock nginx image runs as root on port 80 and its config proxies to a Servic
 
 ## Versions and upgrades
 
-Upstream publishes no release tags, only `latest` and `sha-<commit>` images built from `master`. The chart pins the commit it was tested against (`appVersion`); set `backend.image.tag`, `ipam.image.tag` and `frontend.image.tag` to `latest` to follow upstream, and keep the three on the same version.
+Upstream only publishes `latest` and `sha-<commit>` images, built from `master`: its git tags (1.0 to 1.3) do not trigger its publish workflow, so there are no versioned images. The chart pins the commit it was tested against (`appVersion`); set `backend.image.tag`, `ipam.image.tag` and `frontend.image.tag` to `latest` to follow upstream, and keep the three on the same version.
 
 The backend creates and migrates its schema every time it starts, with no locking, so start with one backend replica. PostgreSQL stays on major version 17; a new major version cannot start on an old data directory and needs a dump and restore.
 
